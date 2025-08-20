@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-pink: #f2ebe3; 
+}
+
+h1 {
+  @apply text-5xl font-bold mb-4; /* Apply desired Tailwind classes */
+}
